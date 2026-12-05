@@ -1,0 +1,6 @@
+{
+  "name": "Friendship School Studio",
+  "description": "Class 8 coding showcase about Friendship School life and study methods by Samiha Jannatul Akter, paired with an interactive workshop feedback and quiz builder with live visual response breakdowns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
