@@ -1,6 +1,11 @@
 import { DailyStage, StudyStory, SurveyConfig, SurveyResponse } from '../types/workshop';
+import heroCampusImg from '../assets/images/friendship_school_campus_1796444920644.jpg';
+import studentsGroupStudyImg from '../assets/images/students_group_study_1796444921758.jpg';
+import studentsCodingLabImg from '../assets/images/students_coding_lab_1796444923082.jpg';
+import studentsOutdoorLearningImg from '../assets/images/students_outdoor_learning_1796444921789.jpg';
+import libraryReadingSessionImg from '../assets/images/library_reading_session_1796444921984.jpg';
 
-export const HERO_CAMPUS_IMAGE = '/src/assets/images/friendship_school_campus_1796444920644.jpg';
+export const HERO_CAMPUS_IMAGE = heroCampusImg;
 
 export const STUDY_STORIES: StudyStory[] = [
   {
@@ -19,7 +24,7 @@ export const STUDY_STORIES: StudyStory[] = [
       en: 'Instead of memorizing alone, Friendship School students gather in small wooden desk circles to explain math problems, science concepts, and Bangla literature to one another.',
       bn: 'মুখস্থ বিদ্যার বদলে ফ্রেন্ডশিপ স্কুলের শিক্ষার্থীরা ছোট ছোট দলে বসে গণিত, বিজ্ঞান ও বাংলা পাঠ একে অপরকে বুঝিয়ে পড়াশোনা করে।',
     },
-    imageSrc: '/src/assets/images/students_group_study_1796444921758.jpg',
+    imageSrc: studentsGroupStudyImg,
     imageAlt: {
       en: 'Friendship School Class 8 students smiling and studying together around a wooden desk with textbooks and notebooks.',
       bn: 'ফ্রেন্ডশিপ স্কুলের অষ্টম শ্রেণির শিক্ষার্থীরা একসাথে কাঠের ডেস্কে বসে পাঠ্যবই ও খাতা নিয়ে পড়াশোনা করছে।',
@@ -59,7 +64,7 @@ export const STUDY_STORIES: StudyStory[] = [
       en: 'In the digital learning room, Class 8 learners like Samiha practice HTML, CSS, logic puzzles, and interactive quizzes—turning school topics into working web projects.',
       bn: 'ডিজিটাল লার্নিং রুমে সামিহার মতো অষ্টম শ্রেণির শিক্ষার্থীরা এইচটিএমএল, সিএসএস, লজিক এবং ইন্টারঅ্যাকটিভ কুইজ তৈরি করে কোডিং শেখে।',
     },
-    imageSrc: '/src/assets/images/students_coding_lab_1796444923082.jpg',
+    imageSrc: studentsCodingLabImg,
     imageAlt: {
       en: 'Class 8 girl student guiding classmates on a laptop inside the Friendship School digital learning coding room.',
       bn: 'ফ্রেন্ডশিপ স্কুলের ডিজিটাল লার্নিং রুমে অষ্টম শ্রেণির একজন ছাত্রী ল্যাপটপে সহপাঠীদের কোডিং দেখাচ্ছে।',
@@ -99,7 +104,7 @@ export const STUDY_STORIES: StudyStory[] = [
       en: 'Surrounded by trees and river breezes, students bring magnifying glasses and field notebooks into the shaded courtyard to study leaves, soil ecosystems, and climate resilience.',
       bn: 'গাছপালা ও নদীর বাতাসে ঘেরা খোলা উঠানে শিক্ষার্থীরা আতশ কাচ ও নোটবুক নিয়ে পাতা, মাটি ও পরিবেশ বিজ্ঞান হাতে-কলমে পর্যবেক্ষণ করে।',
     },
-    imageSrc: '/src/assets/images/students_outdoor_learning_1796444921789.jpg',
+    imageSrc: studentsOutdoorLearningImg,
     imageAlt: {
       en: 'Friendship School teacher guiding students outdoors at a wooden table with plant samples and magnifying glasses.',
       bn: 'ফ্রেন্ডশিপ স্কুলের শিক্ষিকা খোলা উঠানে কাঠের টেবিলে শিক্ষার্থীদের উদ্ভিদের নমুনা ও আতশ কাচ দিয়ে বিজ্ঞান শেখাচ্ছেন।',
@@ -139,7 +144,7 @@ export const STUDY_STORIES: StudyStory[] = [
       en: 'Perforated brick walls keep the Friendship School library naturally cool and bright while students read Bengali literature, English stories, and coding reference guides.',
       bn: 'জালি ইটের দেয়ালে তৈরি প্রাকৃতিক আলো-বাতাসের পাঠাগারে শিক্ষার্থীরা বাংলা সাহিত্য, ইংরেজি গল্প এবং কোডিংয়ের সহায়ক বই পড়ে।',
     },
-    imageSrc: '/src/assets/images/library_reading_session_1796444921984.jpg',
+    imageSrc: libraryReadingSessionImg,
     imageAlt: {
       en: 'Students sitting at a wooden library table reading books beside sunlit perforated brick walls and wooden bookshelves.',
       bn: 'আলোঝলমলে জালি ইটের দেয়াল ও কাঠের বইয়ের তাকের পাশে বসে শিক্ষার্থীরা বই পড়ছে ও নোট তৈরি করছে।',

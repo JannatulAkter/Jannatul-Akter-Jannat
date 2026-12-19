@@ -54,6 +54,10 @@ export default function App() {
     }
   }, [responses]);
 
+  useEffect(() => {
+    document.documentElement.lang = lang;
+  }, [lang]);
+
   // Keep default survey text synchronized when switching language if user hasn't customized ID
   const handleSwitchLanguage = (nextLang: Language) => {
     setLang(nextLang);
